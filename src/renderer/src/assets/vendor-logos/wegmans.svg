@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Wegmans</title>
+  <rect width="64" height="64" rx="14" fill="#fff8ec"/>
+  <path d="M10 18h8l4 27 6-20h8l6 20 4-27h8l-7 38h-9l-6-19-6 19h-9L10 18Z" fill="#8a1538"/>
+  <path d="M11 12h42" stroke="#d5ad6d" stroke-width="3" stroke-linecap="round"/>
+</svg>
